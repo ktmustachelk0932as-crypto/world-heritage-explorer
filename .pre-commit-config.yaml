@@ -10,7 +10,7 @@ repos:
       - id: detect-private-key
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # pyproject.toml / uv.lock の ruff バージョンと揃える
-    rev: v0.16.5
+    rev: v0.17.6
     hooks:
       - id: ruff-check
         args: [--fix]
